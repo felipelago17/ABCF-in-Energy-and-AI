@@ -1,6 +1,6 @@
 {
   "created": "2026-07-03",
-  "last_updated": "2026-12-15T04:43:40.735977+00:00",
+  "last_updated": "2026-12-17T14:57:28.984068+00:00",
   "total_cases": 0,
   "note": "Machine-maintained registry of ABCF enforcement candidates. Items added by the monitor carry needs_review:true until verified against a primary source (see CONTRIBUTING.md). Verified case studies live in case-studies/.",
   "cases": [],
